@@ -1,0 +1,107 @@
+{
+  "metrics": [
+    [
+      "Randomized rows",
+      "2050",
+      "Balanced alternating assignment"
+    ],
+    [
+      "Mean segment uplift",
+      "14.4 pp",
+      "Treatment minus control"
+    ],
+    [
+      "Best segment",
+      "S5",
+      "Estimated heterogeneous effect"
+    ],
+    [
+      "Largest lift",
+      "32.7 pp",
+      "Synthetic experiment"
+    ]
+  ],
+  "chart": [
+    "Conversion (%) by segment",
+    "Control",
+    "Treatment"
+  ],
+  "points": [
+    [
+      "S1",
+      28.780487804878046,
+      32.19512195121951
+    ],
+    [
+      "S2",
+      31.70731707317073,
+      35.609756097560975
+    ],
+    [
+      "S3",
+      27.80487804878049,
+      43.41463414634146
+    ],
+    [
+      "S4",
+      41.951219512195124,
+      58.536585365853654
+    ],
+    [
+      "S5",
+      37.073170731707314,
+      69.7560975609756
+    ]
+  ],
+  "columns": [
+    "Segment",
+    "Treated",
+    "Control n",
+    "Control rate",
+    "Treatment rate",
+    "Uplift pp"
+  ],
+  "rows": [
+    [
+      "S1",
+      205,
+      205,
+      "28.8%",
+      "32.2%",
+      3.41
+    ],
+    [
+      "S2",
+      205,
+      205,
+      "31.7%",
+      "35.6%",
+      3.9
+    ],
+    [
+      "S3",
+      205,
+      205,
+      "27.8%",
+      "43.4%",
+      15.61
+    ],
+    [
+      "S4",
+      205,
+      205,
+      "42.0%",
+      "58.5%",
+      16.59
+    ],
+    [
+      "S5",
+      205,
+      205,
+      "37.1%",
+      "69.8%",
+      32.68
+    ]
+  ],
+  "note": "Difference-in-means on randomized synthetic data. No observational causal identification, EconML or DoWhy."
+}
